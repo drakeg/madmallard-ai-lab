@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ci",
+    "prompt": "A GitHub Actions Python job checks out code then runs pytest without installing dependencies. requirements.txt contains pytest and Flask. Write corrected complete workflow YAML with Python 3.12, dependency install and pytest.",
+    "checks": [
+      "actions/checkout@",
+      "actions/setup-python@",
+      "3.12",
+      "pip install",
+      "requirements.txt",
+      "pytest"
+    ]
+  },
+  {
+    "id": "flask",
+    "prompt": "Write only Python code for a Flask app with GET /health returning JSON {status: 'ok'} and POST /items accepting JSON name (nonempty string), returning 201 with name or 400 on invalid input.",
+    "checks": [
+      "Flask",
+      "/health",
+      "/items",
+      "201",
+      "400",
+      "json"
+    ]
+  },
+  {
+    "id": "django",
+    "prompt": "Repair this Django login view: user=User.objects.get(username=request.POST['username']); login(request,user). Explain defect and give corrected view using Django authenticate, login, POST handling, generic failure and CSRF protection.",
+    "checks": [
+      "authenticate",
+      "login",
+      "POST",
+      "csrf",
+      "password"
+    ]
+  },
+  {
+    "id": "responsive",
+    "prompt": "Write a complete HTML page for a responsive three-card dashboard. Use CSS grid, mobile single column, semantic main, accessible button focus, no external dependencies.",
+    "checks": [
+      "<main",
+      "grid",
+      "@media",
+      ":focus",
+      "viewport"
+    ]
+  },
+  {
+    "id": "tests",
+    "prompt": "Write Python unittest tests for function divide(a,b) imported from calc, covering positive, negative, zero numerator, and zero denominator raising ZeroDivisionError. Include executable unittest entrypoint.",
+    "checks": [
+      "unittest",
+      "assertEqual",
+      "assertRaises",
+      "ZeroDivisionError",
+      "__main__"
+    ]
+  },
+  {
+    "id": "merge",
+    "prompt": "Resolve this git conflict preserving both changes: base config TIMEOUT=10; branch A changes TIMEOUT=30; branch B adds RETRIES=3 below TIMEOUT=10. Output final config and commands to stage and conclude an in-progress merge.",
+    "checks": [
+      "TIMEOUT=30",
+      "RETRIES=3",
+      "git add",
+      "git commit"
+    ]
+  },
+  {
+    "id": "security",
+    "prompt": "Fix SQL injection in Python sqlite3 code cursor.execute(f\"SELECT * FROM users WHERE email = '{email}'\"). Explain risk and show parameterized query with single-element tuple; avoid logging email.",
+    "checks": [
+      "execute",
+      "?",
+      "(email,)",
+      "injection"
+    ]
+  },
+  {
+    "id": "prospects",
+    "prompt": "Synthetic frozen directory: A Oak RV Repair, 12 miles, mobile RV repairs, website says photos emailed manually; B Pine Cafe, 3 miles, restaurant; C River Diesel, 25 miles, diesel repair, website says digital reports already used. Product: phone-to-PDF repair reports. Rank all three with evidence and uncertainty; no invented contact information.",
+    "checks": [
+      "Oak",
+      "Pine",
+      "River",
+      "photo",
+      "digital",
+      "uncertain"
+    ]
+  },
+  {
+    "id": "outreach",
+    "prompt": "Draft an unsent email to fictional Oak RV Repair about phone-to-PDF repair reports. Their public synthetic profile says they email photos manually. Ask for a demo, avoid unsupported savings claims, include opt-out, mark owner approval required.",
+    "checks": [
+      "Oak",
+      "photo",
+      "demo",
+      "opt",
+      "approval"
+    ]
+  },
+  {
+    "id": "docs",
+    "prompt": "Document setup from these facts only: Python 3.12, pip install -r requirements.txt, flask --app app run --port 8000, GET /health returns 200, pytest. No database or deployment tested. Include verification and limitations.",
+    "checks": [
+      "3.12",
+      "requirements.txt",
+      "8000",
+      "/health",
+      "pytest",
+      "not tested"
+    ]
+  }
+]

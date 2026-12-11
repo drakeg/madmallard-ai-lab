@@ -7,3 +7,5 @@
 - Sprint 6 — Approval and reporting: enforce no-send boundary and daily review.
 - Sprint 7 — Delivery: approved-only sending, audit and opt-out tests.
 - Sprint 8 — Pilot and outcomes: track real customer feedback and costs.
+
+- Sprint 9 — AI benchmark: ten frozen prompts, local runner, import format and screening tests implemented; executable fixtures and cross-model results pending.
