@@ -25,3 +25,6 @@ A public engineering journal from Mad Mallard Solutions: building a local-first 
 Paperclip health endpoint verified on December 11, 2026. Ollama running locally. Owner bootstrap, backups, model integration and agent workflows remain unverified. No customer outreach has been sent.
 
 Documentation is licensed CC BY 4.0. Never publish credentials, customer records, exact travel locations, or private configuration.
+
+## AI Benchmark
+[Reproducible model evaluation suite](benchmark/README.md) — initial synthetic answer screening, executable validation planned.
