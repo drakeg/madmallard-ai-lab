@@ -1,0 +1,19 @@
+name: Documentation checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required documents and local README links
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          for name in ['README.md','AGENTS.md','CONTRIBUTING.md','SPRINTS.md','BACKLOG.md','RELEASES.md','LICENSE']:
+              assert pathlib.Path(name).is_file(), name
+          for target in re.findall(r'\]\(([^)]+)\)', pathlib.Path('README.md').read_text()):
+              if '://' not in target:
+                  assert pathlib.Path(target).exists(), target
+          PY

@@ -1,0 +1,2 @@
+# ADR 0001: Local-first AI
+Accepted direction, implementation pending. Prefer Ollama and existing hardware; no paid API fallback without owner authorization. Start small because the Mac also runs development and editing workloads. Use private loopback access and separate persistent storage. Keep the documentation repository public but operational records private. Revisit after model benchmarks and backup validation.

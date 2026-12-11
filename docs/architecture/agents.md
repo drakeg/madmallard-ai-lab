@@ -1,0 +1,6 @@
+# Proposed agent organization
+Owner approves budgets and outreach. CEO Chester prioritizes revenue; CTO Bob oversees engineering; CMO Jane coordinates product-specific prospect agents.
+Initial product targets: Repair Photo Reports (repair shops), Campground Guide (RV parks), SiteScout (web agencies), Backup Proof (IT providers), Realtor Suite (brokerages), Workstead (SMBs), CreatorDesk (creators), OpenSEO (agencies), Stripe Deposit Exceptions (bookkeepers), Project Tracker (contractors), VideoShare (videographers), Tickets (service departments), Business Accessibility (local businesses).
+## Proposed workflow
+Discover public business leads within a configurable market; verify sources and product fit; deduplicate; draft personalized messages; submit for owner review. A separate sender must enforce recipient and exact message approval, expiry, opt-outs, audit history and duplicate prevention. Research agents must not have sending credentials. No automated follow-ups without approval.
+Use city-level location, permission-based location services or manual override; never publish travel history. Default proposal: 50-mile radius and daily refresh, five qualified prospects per product daily, consolidated review at 10 AM. All defaults configurable and not yet implemented.
