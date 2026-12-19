@@ -12,3 +12,5 @@
 | 009 | From open-source software to first paid customer | Real outcomes only |
 
 Each episode needs a hook, reproducible demo, evidence, lessons, privacy review, and relevant repository links.
+
+- 010: Local AI vs paid AI — compare identical tasks, publish measured results and limitations.
